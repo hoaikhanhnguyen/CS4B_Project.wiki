@@ -2,5 +2,5 @@ Welcome to the CS4B_Project wiki!
 
 Table of Contents:
 
-[Basic Git Workflow](https://github.com/hoaikhanhnguyen/CS4B_Project/wiki/Basic-Git-Workflow)
-[Git Branching off Dev Branch](https://github.com/hoaikhanhnguyen/CS4B_Project/wiki/Git-Branching-off-Dev-Branch)
+* [Basic Git Workflow](https://github.com/hoaikhanhnguyen/CS4B_Project/wiki/Basic-Git-Workflow)
+* [Git Branching off Dev Branch](https://github.com/hoaikhanhnguyen/CS4B_Project/wiki/Git-Branching-off-Dev-Branch)
